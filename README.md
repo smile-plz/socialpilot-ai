@@ -8,6 +8,15 @@ This repository ships with a demo brand, **毛孩日常 PawDaily** (pet daily-ca
 
 > 繁中摘要：SocialPilot AI 是企業 AI 社群編輯 MVP。系統負責趨勢研究、主題提案、文案草稿、事實查證與宣稱風險審核，但**未經人工核准絕不發布**；核准只對核准當下的 exact 版本有效，任何修改都要重新審核。本 repo 以寵物日常照護示範品牌「毛孩日常 PawDaily」（吉祥物為兔子 Fifi）呈現完整流程，產品為示意、非真實上市商品。
 
+
+![SocialPilot AI 工作流程](assets/workflow.svg)
+
+| 每日總覽 | 內容審核中心 |
+|---|---|
+| ![每日總覽示範畫面](assets/dashboard-overview.svg) | ![內容審核中心示範畫面](assets/review-center.svg) |
+
+<p align="center"><img src="assets/sample-post.svg" width="420" alt="PawDaily 示範貼文"></p>
+
 ## Why human approval is the product
 
 Most AI content tools optimize for volume. SocialPilot AI optimizes for trust:
